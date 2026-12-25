@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Kiyosuna Sans';
+  src: url('/fonts/kiyosuna-sans-l.otf') format('opentype');
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kiyosuna Sans';
+  src: url('/fonts/kiyosuna-sans-b.otf') format('opentype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ithaca';
+  src: url('/fonts/ithaca.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --night-950: #090f20;
+  --night-900: #10182e;
+  --night-800: #182542;
+  --blue-700: #293e6b;
+  --blue-500: #586c94;
+  --dusk: #a4a3bb;
+  --sunset: #cf9a7e;
+  --paper: #e8e6e3;
+  --paper-deep: #d8d7d9;
+  --ink: #151b2b;
+  --text-secondary: #4b5263;
+  --text-muted: #626879;
+  --text-on-dark: #ecebef;
+  --line: #29344d45;
+  --line-dark: #a4a3bb45;
+
+  font-family: 'Kiyosuna Sans', sans-serif;
+  font-synthesis: none;
+  color-scheme: light;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+  background: var(--paper-deep);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--paper-deep);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible),
+input:focus:not(:focus-visible) {
+  outline: none;
+}
+
+section[id] {
+  scroll-margin-top: 20px;
+}
+
+#root {
+  min-height: 100dvh;
+}
